@@ -31,8 +31,13 @@ Just make sure that the API key is enabled when using the code and disable it on
 
 !!!! Limits of the free plan
 This is a completely free way to check the comment, but we have some restriction you must keep in mind.
-This API offers 10,000 units a day which refreshes every day at 1:30 PM IST.
-50 videos can be fetched with 1 Unit.
-100 comments getting fetched take 1 unit.
-(That means we can easily go threw 10,00,000 comments a day. If there are more you may get 403 quota error.)
-It will also take replies into consideration, but it is limited to just 5 replies per comment.
+
+* This API offers 10,000 units a day which refreshes every day at 1:30 PM IST.
+  
+* 50 videos can be fetched with 1 Unit.
+  
+* 100 comments getting fetched take 1 unit.
+
+* (That means we can easily go threw 10,00,000 comments a day. If there are more you may get 403 quota error.)
+
+* It will also take replies into consideration, but it is limited to just 5 replies per comment.
