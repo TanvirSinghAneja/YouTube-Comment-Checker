@@ -1,0 +1,50 @@
+Enter your YouTube API key: ··········
+Enter Channel ID: UCCgS_0yaZqsHj2dLCc34ETA
+
+Enter phrases or words to search.
+You can enter one at a time or separate multiple with commas.
+Press Enter on an empty line when finished.
+
+Phrase(s): charlie chaplin ,classic comedy   ,words , without laughing   , legend 
+Phrase(s): 
+
+Channel: Happy Monks
+Videos found: 41
+Analysing videos: 100%
+ 100%
+
+===========================================================================
+                              TODAY'S ANALYSIS                             
+===========================================================================
+Channel: Happy Monks
+Videos: 41
+Comments scanned: 4,919
+Unique matching comments: 365
+---------------------------------------------------------------------------
+TARGET PHRASE                       OCCURRENCES         COMMENTS CONTAINING
+---------------------------------------------------------------------------
+charlie chaplin                             314                         309
+classic comedy                                3                           3
+words                                         4                           4
+without laughing                              2                           2
+legend                                       69                          68
+===========================================================================
+
+===========================================================================
+                            CUMULATIVE ANALYSIS                            
+===========================================================================
+Channel: Happy Monks
+Videos: 41
+Comments scanned: 4,919
+Unique matching comments: 365
+---------------------------------------------------------------------------
+TARGET PHRASE                       OCCURRENCES         COMMENTS CONTAINING
+---------------------------------------------------------------------------
+charlie chaplin                             314                         309
+classic comedy                                3                           3
+words                                         4                           4
+without laughing                              2                           2
+legend                                       69                          68
+===========================================================================
+
+Saved file: analysis_progress.json
