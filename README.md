@@ -50,7 +50,7 @@ Then click on more and scroll down to the share channel option
 <img width="722" height="837" alt="image" src="https://github.com/user-attachments/assets/3ab2cd24-118b-443f-a589-4529b5494c22" />
 
 Then copy Channel ID
+
 <img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/a1b3b324-ff8f-4596-b5a0-f10d03d36da0" />
 
-
-
+Finally, just copy the entire code in the code.py file and you can run it in google colab. Just add your Youtube API key and channel Id of your choice.
