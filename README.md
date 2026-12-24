@@ -41,3 +41,16 @@ This is a completely free way to check the comment, but we have some restriction
 * (That means we can easily go threw 10,00,000 comments a day. If there are more you may get 403 quota error.)
 
 * It will also take replies into consideration, but it is limited to just 5 replies per comment.
+
+
+Now to get the channel id open you favorite youtube channel
+for eg <img width="1380" height="800" alt="image" src="https://github.com/user-attachments/assets/31689091-292b-4d09-b2be-feeba2a87712" />
+
+Then click on more and scroll down to the share channel option
+<img width="722" height="837" alt="image" src="https://github.com/user-attachments/assets/3ab2cd24-118b-443f-a589-4529b5494c22" />
+
+Then copy Channel ID
+<img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/a1b3b324-ff8f-4596-b5a0-f10d03d36da0" />
+
+
+
