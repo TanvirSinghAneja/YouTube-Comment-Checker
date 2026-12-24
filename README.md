@@ -286,6 +286,14 @@ It does not represent the percentage of all comments because YouTube does not pr
 - tqdm
 - Google Colab
 
+## AI Assistance and Learning
+
+AI tools were used during the development of this project to help generate code, troubleshoot errors, and improve its functionality.
+
+I am actively learning the Python concepts and API workflows used in this project. My goal is not just to build a working application, but also to understand how each component works and gradually become capable of developing and maintaining it independently.
+
+This project is part of my ongoing journey of learning Python through practical, real-world projects.
+
 ## Author
 
 **Tanvir Singh Aneja**
